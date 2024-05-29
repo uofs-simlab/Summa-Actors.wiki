@@ -7,6 +7,8 @@ For this workshop there are two methods to get up and running with Summa-Actors.
 the [CIROH Cloud Service](https://ciroh.awi.2i2c.cloud/). The second a docker image set up with all the tools to get started.
 
 ### CIROH Cloud Service
+
+#### Compiling Summa-Actors
 1. Navigate to https://ciroh.awi.2i2c.cloud/
   - Note Sign up may be required
 2. Choose server option - small
@@ -22,9 +24,23 @@ the [CIROH Cloud Service](https://ciroh.awi.2i2c.cloud/). The second a docker im
   - Run: source ./build.sh
 8. This will compile Summa-Actors and automatically setup the environment for running the laugh tests. A successful compile should result in a summa_actors.exe binary in the Summa-Actors/bin folder
 
+#### Running Summa-Actors
+1. cd ~
+2. git clone https://git.cs.usask.ca/numerical_simulations_lab/hydrology/laugh_tests.git
+3. cd laugh_tests
+4. Edit `test_settings.json` to the following. Ensure that the Executables field points to the summa_actors.exe file in relationship to your environment.
+```json
+{
+    "Test_List": ["all"],
 
+    "Solver": "ida",
 
-
+    "Executables": ["/home/jovyan/Summa-Actors/bin/summa_actors.exe"]
+}
+```
+5. Run `python3 laugh_tests.py init`
+6. Run `python3 laugh_tests.py run`
+7. That is it you should now be running Summa-Actors!
 
 
 ### Docker 
