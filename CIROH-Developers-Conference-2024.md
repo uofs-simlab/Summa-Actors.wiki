@@ -82,7 +82,10 @@ Once inside the docker container you should see you are in the `/code` directory
 3. `python3 laugh_tests.py run`
 
 
+## More Information
+The purpose of this workshop was to introduce you to a specific application of the Actor Model and the sundials suite of solvers in a hydrological application. We invite you to continue to experiment and ask specific questions in the workshop. The above is meant to get users up to speed quickly and introduce you to the basic workflow for setting up this software for running on larger clusters.
 
+For specific usability instructions please visit the Readme for the most up-to-date information, and this wiki for more specific information as it becomes available.
 
 
 
