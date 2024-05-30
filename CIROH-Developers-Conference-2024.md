@@ -44,5 +44,46 @@ the [CIROH Cloud Service](https://ciroh.awi.2i2c.cloud/). The second a docker im
 
 
 ### Docker 
+A Docker image was created for this workshop with all the packaged software, and can be pulled from: https://hub.docker.com/repository/docker/kklenk/ciroh-workshop/general
+
+#### Obtaining the Docker Image
+There are two tagged version that correspond to the two major CPU architectures:
+
+Macs with Apple Silicon (M-Series Processors)
+ - docker pull kklenk/ciroh-workshop:arm
+
+Most other machines (Intel/AMD):
+ - docker pull kklenk/ciroh-workshop:x86
+
+#### Connecting to the Docker image
+
+1. Obtain the correct image for your machine from the instructions above
+2. `docker run -itd (kklenk/ciroh-workshop:x86 or kklenk/ciroh-workshop:arm)`
+3. View running docker images with: `docker ps`
+ - The output should look like the following, copy the `CONTAINER ID`
+```bash
+docker ps
+CONTAINER ID   IMAGE            COMMAND       CREATED          STATUS          PORTS     NAMES
+14e35ab862ea   ciroh-workshop   "/bin/bash"   11 minutes ago   Up 11 minutes             angry_wright
+```
+4. Attach to the docker image: `docker attach YOUR_CONTAINER_ID` (YOUR_CONTAINER_ID=14e35ab862ea from the example above)
+
+#### Compiling Summa-Actors
+Once inside the docker container you should see you are in the `/code` directory
+
+1. `cd Summa-Actors/build/v4_build_scripts`
+2. `source ./build_v4_local.sh`
+3. This will create a summa_actors.exe executable in `/code/Summa-Actors/bin/`
+
+
+#### Running the Laugh-Tests
+1. `cd /code/laugh_tests`
+2. `python3 laugh_tests.py init`
+3. `python3 laugh_tests.py run`
+
+
+
+
+
 
 
