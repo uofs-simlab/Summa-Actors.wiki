@@ -10,10 +10,8 @@ the [CIROH Cloud Service](https://ciroh.awi.2i2c.cloud/). The second a docker im
 
 #### Compiling Summa-Actors
 1. Navigate to https://ciroh.awi.2i2c.cloud/
-  - Note Sign up may be required
 2. Choose server option - small
-3. On the image dropdown, select "other"
-4. In the custom image box input: quay.io/benlee7411/devcon24:kklenk
+3. On the image dropdown, select: DevCon24 Workshop: Using Actors for Parallelization in Hydrology
 5. Click start at the bottom to start the server
 6. Now within the "launcher' screen, open a terminal
 7. Within the terminal complete the following steps:
@@ -56,7 +54,6 @@ Most other machines (Intel/AMD):
  - docker pull kklenk/ciroh-workshop:x86
 
 #### Connecting to the Docker image
-
 1. Obtain the correct image for your machine from the instructions above
 2. `docker run -itd (kklenk/ciroh-workshop:x86 or kklenk/ciroh-workshop:arm)`
 3. View running docker images with: `docker ps`
