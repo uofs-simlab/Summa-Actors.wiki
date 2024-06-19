@@ -2,6 +2,9 @@
 
 The workshop on Using Actors for Parallelization in Hydrology will have a mix of interactive use of SUMMA-Actors to allow users to get a feel for how to use the actor model in practice, and for how to get started with the Sundials suite of solvers. One aspect we want to stress is that although this workshop has focus on a specific model, we invite you to think about how the actor model and Sundials solvers can be applied to your individual workflows and the broader nextGEN community. For the interactive part of the workshop we will be setting walking through using SUMMA-Actors early in the workshop, then as users get the opportunity to use and play around with the model, we will cover the high-level aspects of the actor model and sundials. 
 
+## Note For Those Who Attended
+The scripts for building Summa-Actors on the CIROH Could Service have been moved to Summa-Actors/utils/ciroh_build_scripts. If you would like to use Summa-Actors on the CIROH cloud, move the ciroh_build_scripts folder to Summa-Actors/build, and follow the instructions below.
+
 ## Getting Started with Summa-Actors
 For this workshop there are two methods to get up and running with Summa-Actors. The first, is what we will be using for the live demo through  
 the [CIROH Cloud Service](https://ciroh.awi.2i2c.cloud/). The second a docker image set up with all the tools to get started.
