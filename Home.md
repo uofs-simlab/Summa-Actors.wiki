@@ -1,9 +1,18 @@
-Welcome to the Summa-Actors wiki!
+# Summa-Actors
+1. [What Is Summa-Actors?](#what-is-summa-actors)
+2. [What Is The Actor Model?](#what-is-the-actor-model)
+3. [Getting Started](#getting-started)
+4. [Conference Participation History](#conference-participation-history)
 
+## What Is Summa-Actors?
 Summa-Actors is an extension to the SUMMA hydrological model that adds increased parallelization and fault-tolerance. Below is a table of contents for helping you navigate using the SUMMA-Actors.
 
-## Version 3 vs Version 4
+### Version 3 vs Version 4
 There are two version of the SUMMA code. Version 3.X.X is the legacy version of the code that does not include the addition of the Sundials solver. Version 4.X.X is the most up to date version that includes all the Sundials additions. The version you need dictates where to get the SUMMA code to include in your build directory.
+
+## What Is The Actor Model?
+
+![actor model](https://github.com/uofs-simlab/Summa-Actors/blob/caf_v1_changes/utils/docs/actor-model.pdf)
 
 ## Installation Instructions
 Instructions for installing on macOS and Linux are available [here](https://github.com/uofs-simlab/Summa-Actors/wiki/Installation-Instructions).
