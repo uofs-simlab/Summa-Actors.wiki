@@ -25,3 +25,11 @@ wait
 ```
 
 In the above example, we ask for 2 nodes, and then we specify how to start a job on each node. In this simple example we start the same job and run the same script. However, this will be updated for how to start Summa-Actors once the development is completed.
+
+
+
+## Anvil-Modules
+module load gcc/11.2.0
+module load openblas
+module load openmpi
+module load netcdf-fortran
