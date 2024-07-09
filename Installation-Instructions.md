@@ -1,3 +1,11 @@
+# Dependencies
+- C++ Actor Framework
+- TBB (Parallel Execution -- C++ Standard Library)
+- NetCDF
+- OpenBlas or LAPACK 
+- Summa
+
+
 # Linux
 
 
