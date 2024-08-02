@@ -1,9 +1,16 @@
 # Supercomputer Use
 
+## Digital Research Alliance of Canada Modules
+```bash
+module load StdEnv/2023
+module load gcc/12.3
+module load openblas
+module load netcdf-fortran
+module load tbb
+```
+
 ## Submission Scripts
 We have some example submission scripts located at https://git.cs.usask.ca/numerical_simulations_lab/actors/Summa-Actors-Utils/-/tree/main/sbatch?ref_type=heads
-
-
 
 ## Distributed Use
 When using Summa-Actors in a mode of operation that requires all nodes in the job to be started at the same time, the following script details need to be specified. Because using actors requires an initialization step of client-server, to connect nodes together, the job script needs to specify how to start the server and the clients individually. This is straightforward when using an array job, however, when one requires that the resources be acquired at the same time then the following can be used:
