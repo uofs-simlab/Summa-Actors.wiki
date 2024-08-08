@@ -106,3 +106,13 @@ absTolAquifr              |       1.0d-4 |       1.0d-3 |       1.0d-3
 ```
 The first column with values is the only one that matters, the second and third column are needed for the program to work, however, they are part of a future feature to have a min and max tolerance. 
 
+### Additional IDA settings
+
+```
+idaMaxOrder              |        5.0000 |             |
+idaMaxInternalSteps      |               |             |
+idaInitStepSize          |               |             |
+idaMinStepSize           |               |             |
+idaMaxStepSize           |               |             | 
+idaMaxErrTestFail        |               |             |
+```
