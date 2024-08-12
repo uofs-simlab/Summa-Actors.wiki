@@ -4,7 +4,6 @@
 ```bash
 module load StdEnv/2023
 module load gcc/12.3
-module load openblas
 module load netcdf-fortran
 module load tbb
 ```
@@ -42,6 +41,5 @@ In the above example, we ask for 2 nodes, and then we specify how to start a job
 
 ## Anvil-Modules
 module load gcc/11.2.0
-module load openblas
 module load openmpi
 module load netcdf-fortran
